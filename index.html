@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Drag the Drag</title>
+    
+    <!-- Bootstrap CSS -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@4.3.1/dist/css/bootstrap.min.css">
+    
+    <!-- Google Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Comic+Neue:wght@400;700&display=swap" rel="stylesheet">
+
+    <!-- Font Awesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+    <!-- Your Custom Styles -->
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+    <!-- BLOB BACKGROUND -->
+    <div class="blob-container">
+        <div class="blob"></div><div class="blob"></div><div class="blob"></div>
+        <div class="blob"></div><div class="blob"></div><div class="blob"></div>
+        <div class="blob"></div><div class="blob"></div><div class="blob"></div>
+        <div class="blob"></div><div class="blob"></div><div class="blob"></div>
+        <div class="blob"></div>
+    </div>
+
+    <!-- Hidden Audio Element -->
+    <audio id="disco-music" loop>
+        <source src="https://www.soundhelix.com/examples/mp3/SoundHelix-Song-1.mp3" type="audio/mpeg">
+    </audio>
+
+    <!-- Hidden Disco Ball -->
+    <div id="disco-ball-container" class="d-none">
+        <div class="disco-ball"></div>
+    </div>
+
+    <header>
+        <nav class="navbar navbar-expand-sm navbar-dark bg-transparent">
+            <a class="navbar-brand font-weight-bold text-dark" href="#">👑 Drag the Drag</a>
+        </nav>
+    </header>
+
+    <div class="container mt-4">
+        <div class="white-content-box">
+            <h1 class="text-center mb-4 display-4">Get Her to the Stage!</h1>
+            
+            <p class="text-center lead">
+                Drag the queen to the <strong>bottom right</strong> to start the party.
+            </p>
+
+            <div class="row mt-4">
+                
+                <!-- Game Area -->
+                <div class="col-xl-8 mb-4">
+                    <div id="containment-wrapper" class="shadow-sm">
+                        <!-- The Stage Zone -->
+                        <div id="the-stage">The Stage 💃</div>
+
+                        <!-- The Draggable Queen -->
+                        <!-- FIX: ID is now drag-queen-pic so JS can find it -->
+                        <img id="drag-queen-pic" src="images/ICICLE.PNG" alt="Drag Queen">
+                    </div>
+                </div>
+
+                <!-- Score Panel -->
+                <div class="col-sm-4">
+                    <div class="score-box">
+                        <h3 class="text-center">C.U.N.T. Meter</h3>
+                        <h1 id="score-display" class="text-center text-primary display-3">0</h1>
+                        
+                        <div class="text-center mb-3">
+                            <small class="text-muted text-uppercase">High Score</small>
+                            <h4 id="high-score-display" class="text-success">0</h4>
+                        </div>
+
+                        <hr>
+                        
+                        <h5>Party Meter</h5>
+                        <div class="progress mb-3" style="height: 25px;">
+                            <div id="score-progress" class="progress-bar progress-bar-striped progress-bar-animated bg-warning" role="progressbar" style="width: 0%;"></div>
+                        </div>
+
+                        <div class="alert alert-info mt-3 font-weight-bold text-center" id="status-message">
+                            Start your engines!
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Scripts -->
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.1.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://code.jquery.com/ui/1.12.1/jquery-ui.min.js"></script>
+    
+    <!-- Custom Script -->
+    <script src="js/scripts.js"></script>
+
+</body>
+</html>
